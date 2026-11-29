@@ -515,6 +515,23 @@
    "time": "19:05:00",
    "url": "https://www.reschcenter.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Resch Center",
+   "title": "Green Bay Gamblers vs. USA Hockey National Team Development Program",
+   "date": "2026-11-28",
+   "time": "18:05:00",
+   "url": "https://www.reschcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/a-drag-queen-christmas-appleton-wisconsin-11-28-2026/event/070064BAA75636CA",
+   "age21": true,
+   "type": "arts"
   }
  ]
 }
