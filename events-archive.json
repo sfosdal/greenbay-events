@@ -540,6 +540,20 @@
    "time": "19:00:00",
    "url": "https://www.ticketmaster.com/straight-no-chaser-appleton-wisconsin-11-29-2026/event/070064A8C6756975",
    "type": "concert"
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Wisconsin Herd vs. Cleveland Charge",
+   "date": "2026-12-01",
+   "time": "11:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-cleveland-charge-oshkosh-wisconsin-12-01-2026/event/0700651C9E452F2B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:38:28.321Z",
+    "from": 22.35
+   }
   }
  ]
 }
