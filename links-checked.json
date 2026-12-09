@@ -1,22 +1,22 @@
 {
  "links": {
   "https://epicgreenbay.com/upcoming-events/": "2026-12-08",
-  "https://www.oshkosharena.com/events": "2026-12-06",
+  "https://www.oshkosharena.com/events": "2026-12-09",
   "https://www.packers.com/lambeau-field/lambeau-field-events/": "2026-12-08",
   "https://www.reschcenter.com/": "2026-12-08",
   "https://www.reschcenter.com/events": "2026-12-08"
  },
  "guard": {
-  "https://epicgreenbay.com/upcoming-events/": "2026-12-05",
-  "https://gamblershockey.com/schedule": "2026-12-05",
-  "https://greenbayphoenix.com/sports/mens-basketball/schedule": "2026-12-05",
-  "https://meyertheatre.org/events/": "2026-12-05",
-  "https://www.nba.com/bucks/schedule": "2026-12-05",
-  "https://www.oshkosharena.com/events": "2026-12-05",
-  "https://www.packers.com/lambeau-field/lambeau-field-events/": "2026-12-05",
-  "https://www.packers.com/schedule/": "2026-12-05",
-  "https://www.reschcenter.com/events": "2026-12-05",
-  "https://www.reschexpo.com/events": "2026-12-05",
+  "https://epicgreenbay.com/upcoming-events/": "2026-12-09",
+  "https://gamblershockey.com/schedule": "2026-12-09",
+  "https://greenbayphoenix.com/sports/mens-basketball/schedule": "2026-12-09",
+  "https://meyertheatre.org/events/": "2026-12-09",
+  "https://www.nba.com/bucks/schedule": "2026-12-09",
+  "https://www.oshkosharena.com/events": "2026-12-09",
+  "https://www.packers.com/lambeau-field/lambeau-field-events/": "2026-12-09",
+  "https://www.packers.com/schedule/": "2026-12-09",
+  "https://www.reschcenter.com/events": "2026-12-09",
+  "https://www.reschexpo.com/events": "2026-12-09",
   "https://www.riversideballroom.com/": "2026-12-08"
  }
 }
