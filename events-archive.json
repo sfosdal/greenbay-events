@@ -593,6 +593,41 @@
     "from": 119.25
    },
    "soldOut": true
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Elmo's Got the Moves Photo Experience",
+   "date": "2026-12-10",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/elmos-got-the-moves-photo-experience-oshkosh-wisconsin-12-10-2026/event/07006497E59A93D9",
+   "tickets": {
+    "box": 67,
+    "resale": 0,
+    "checked": "2026-12-10T00:38:04.048Z",
+    "from": 40
+   }
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Elmo's Got the Moves",
+   "date": "2026-12-10",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/elmos-got-the-moves-oshkosh-wisconsin-12-10-2026/event/07006488BE205A1F",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:38:24.125Z",
+    "from": 46
+   }
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "The Spirit Of Christmas",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-spirit-of-christmas-appleton-wisconsin-12-10-2026/event/07006513C3716D78",
+   "type": "concert"
   }
  ]
 }
