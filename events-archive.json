@@ -628,6 +628,43 @@
    "time": "19:00:00",
    "url": "https://www.ticketmaster.com/the-spirit-of-christmas-appleton-wisconsin-12-10-2026/event/07006513C3716D78",
    "type": "concert"
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Wisconsin Herd vs. Motor City Cruise",
+   "date": "2026-12-12",
+   "time": "12:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-motor-city-cruise-oshkosh-wisconsin-12-12-2026/event/0700651C9E4C2F30",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:02:07.760Z",
+    "from": 24.4
+   }
+  },
+  {
+   "venue": "Resch Center",
+   "title": "Green Bay Gamblers vs. Chicago Steel",
+   "date": "2026-12-12",
+   "time": "18:05:00",
+   "url": "https://www.reschcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Boogie And The Yo-yoz: Christmas With You",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/boogie-and-the-yoyoz-christmas-with-appleton-wisconsin-12-12-2026/event/0700650599C23CDC",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:02:27.952Z",
+    "from": 143.1
+   },
+   "soldOut": true
   }
  ]
 }
