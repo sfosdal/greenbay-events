@@ -665,6 +665,48 @@
     "from": 143.1
    },
    "soldOut": true
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Wisconsin Herd vs. Motor City Cruise",
+   "date": "2026-12-13",
+   "time": "12:30:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-motor-city-cruise-oshkosh-wisconsin-12-13-2026/event/0700651C9E522F36",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:29:01.200Z",
+    "from": 24.4
+   }
+  },
+  {
+   "venue": "Resch Center",
+   "title": "Bart Starr Plaza Tailgate Party",
+   "date": "2026-12-13",
+   "time": "15:50:00",
+   "url": "https://www.reschcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Lambeau Field",
+   "title": "Green Bay Packers vs. Buffalo Bills",
+   "date": "2026-12-13",
+   "time": "19:20:00",
+   "url": "https://www.ticketmaster.com/green-bay-packers-vs-buffalo-bills-green-bay-wisconsin-12-13-2026/event/0700646BCF7488D4",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:29:21.217Z",
+    "from": 184.5
+   },
+   "soldOut": true
   }
  ]
 }
