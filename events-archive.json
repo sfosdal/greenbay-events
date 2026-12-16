@@ -707,6 +707,35 @@
     "from": 184.5
    },
    "soldOut": true
+  },
+  {
+   "venue": "Oshkosh Arena",
+   "title": "Wisconsin Herd vs. Noblesville Boom",
+   "date": "2026-12-15",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/wisconsin-herd-vs-noblesville-boom-oshkosh-wisconsin-12-15-2026/event/0700651C9E582F39",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:13:54.213Z",
+    "from": 22.35
+   }
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-15-2026/event/0700651BBD293805",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:37:18.798Z",
+    "from": 50.3
+   },
+   "soldOut": true
   }
  ]
 }
