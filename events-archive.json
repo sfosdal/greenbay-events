@@ -766,6 +766,29 @@
     "from": 41.74
    },
    "soldOut": true
+  },
+  {
+   "venue": "Resch Center",
+   "title": "Green Bay Gamblers vs. Muskegon Lumberjacks",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://www.reschcenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-18-2026/event/0700651BBD39384E",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-13T00:29:27.529Z",
+    "from": 50.09
+   },
+   "soldOut": true
   }
  ]
 }
