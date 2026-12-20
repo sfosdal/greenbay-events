@@ -789,6 +789,36 @@
     "from": 50.09
    },
    "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-19-2026/event/0700651BBD4438B1",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-16T00:04:24.754Z",
+    "from": 41.74
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-19-2026/event/0700651BBD3F3887",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:43:20.723Z",
+    "from": 54.86
+   },
+   "soldOut": true
   }
  ]
 }
