@@ -819,6 +819,56 @@
     "from": 54.86
    },
    "soldOut": true
+  },
+  {
+   "venue": "Lambeau Field",
+   "title": "Green Bay Packers vs. Miami Dolphins",
+   "date": "2026-12-20",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/green-bay-packers-vs-miami-dolphins-green-bay-wisconsin-12-20-2026/event/0700646BCF7A88DB",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T01:03:12.355Z",
+    "from": 92.82
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-20-2026/event/0700651BBD5138CD",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T01:03:32.370Z",
+    "from": 54.86
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fox Cities P.A.C.",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/maybe-happy-ending-touring-appleton-wisconsin-12-20-2026/event/0700651BBD4C38C9",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:53:24.011Z",
+    "from": 30
+   },
+   "soldOut": true
   }
  ]
 }
